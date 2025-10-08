@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AudioCloner - Умный синтез речи</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Шапка сайта -->
+    <header class="bg-gray-900/80 backdrop-blur-sm sticky top-0 z-50 border-b border-gray-700">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-white">
+                <span class="text-indigo-400">Audio</span>Cloner
+            </h1>
+            <div class="flex items-center space-x-6 text-sm">
+                <a href="https://t.me/jacinth_f" target="_blank" class="hover:text-indigo-400 transition-colors duration-200 flex items-center space-x-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13H2l2.39 4.39L15 22l7-20zM22 2l-7 10h0"/></svg>
+                    <span>Telegram</span>
+                </a>
+                <a href="mailto:10franklin23@gmail.com" class="hover:text-indigo-400 transition-colors duration-200 flex items-center space-x-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    <span>Email</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="container mx-auto px-6 py-16">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-white leading-tight">Синтезируйте речь голосом, который <span class="text-indigo-400">не отличить от реального</span></h2>
+            <p class="mt-4 text-lg text-gray-400">Мы создаем высококачественную озвучку для любых задач: от видеороликов и подкастов до голосовых ассистентов и IVR-систем.</p>
+        </div>
+
+        <!-- Фичи -->
+        <div class="mt-20">
+            <h3 class="text-3xl font-bold text-center text-white mb-12">Наши возможности</h3>
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Фича 1: Паузы -->
+                <div class="bg-gray-800/50 p-6 rounded-xl border border-gray-700 text-center transition-all duration-300 hover:border-indigo-500 hover:shadow-2xl hover:shadow-indigo-500/10">
+                    <div class="flex justify-center items-center mb-4 h-12 w-12 rounded-full bg-indigo-500/10 mx-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-indigo-400"><path d="M10 2h4"/><path d="M12 14v-8"/><path d="M4 22h16"/><path d="M6 22h.01"/><path d="M18 22h.01"/></svg>
+                    </div>
+                    <h4 class="font-semibold text-lg text-white">Управление паузами</h4>
+                    <p class="text-gray-400 mt-2 text-sm">Добавляйте тишину нужной длительности с помощью тега <code class="bg-gray-700 text-indigo-300 rounded px-1 text-xs">[пауза 500мс]</code>.</p>
+                </div>
+                <!-- Фича 2: Акценты -->
+                <div class="bg-gray-800/50 p-6 rounded-xl border border-gray-700 text-center transition-all duration-300 hover:border-indigo-500 hover:shadow-2xl hover:shadow-indigo-500/10">
+                    <div class="flex justify-center items-center mb-4 h-12 w-12 rounded-full bg-indigo-500/10 mx-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-indigo-400"><path d="m3 12 3-3 3 3-3 3-3-3z"/><path d="m12 12 3-3 3 3-3 3-3-3z"/><path d="M6 12h12"/></svg>
+                    </div>
+                    <h4 class="font-semibold text-lg text-white">Расстановка акцентов</h4>
+                    <p class="text-gray-400 mt-2 text-sm">Выделяйте нужные слова и ставьте правильное <code class="bg-gray-700 text-indigo-300 rounded px-1 text-xs">удар+ение</code> для естественного звучания.</p>
+                </div>
+                <!-- Фича 3: Интонации -->
+                <div class="bg-gray-800/50 p-6 rounded-xl border border-gray-700 text-center transition-all duration-300 hover:border-indigo-500 hover:shadow-2xl hover:shadow-indigo-500/10">
+                    <div class="flex justify-center items-center mb-4 h-12 w-12 rounded-full bg-indigo-500/10 mx-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-indigo-400"><path d="M12 2a10 10 0 0 0-8 4 10 10 0 0 0-2 8 10 10 0 0 0 10 10 10 10 0 0 0 8-2 10 10 0 0 0 4-8 10 10 0 0 0-2-8 10 10 0 0 0-8-4Z"/><path d="M8 15a4 4 0 0 0 8 0"/></svg>
+                    </div>
+                    <h4 class="font-semibold text-lg text-white">Изменение интонации</h4>
+                    <p class="text-gray-400 mt-2 text-sm">Передавайте эмоции, заставляя диктора говорить <code class="bg-gray-700 text-indigo-300 rounded px-1 text-xs">ш+опотом</code> или другими интонациями.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Стоимость -->
+        <div class="mt-20 max-w-2xl mx-auto text-center bg-gray-800/50 p-8 rounded-2xl border border-gray-700 shadow-2xl shadow-indigo-500/10">
+             <h3 class="text-3xl font-bold text-white mb-4">Прозрачные цены</h3>
+             <p class="text-5xl font-extrabold text-indigo-400">16 ₽</p>
+             <p class="text-gray-400 mt-2">за одну минуту готовой озвучки</p>
+             <p class="mt-6 max-w-md mx-auto text-gray-400">Никаких скрытых платежей. Вы платите только за результат. Свяжитесь с нами для обсуждения вашего проекта!</p>
+        </div>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="bg-gray-900 border-t border-gray-800">
+        <div class="container mx-auto px-6 py-6 text-sm text-gray-500 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="text-center md:text-left">
+                <p>Самозанятый Загидуллин Ильнур Иштимерович</p>
+                <p>ИНН 020105520680</p>
+            </div>
+            <div class="text-center md:text-right">
+                <p>&copy; 2024 AudioCloner. Все права защищены.</p>
+                <p>Контакты: <a href="mailto:10franklin23@gmail.com" class="hover:text-indigo-400">10franklin23@gmail.com</a></p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
+
